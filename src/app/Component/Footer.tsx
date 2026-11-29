@@ -2,19 +2,13 @@
 
 import { Linkedin } from "lucide-react";
 import React, { useEffect, useState } from "react";
-import {
-  FaFacebookF,
-  FaTiktok,
-  FaWhatsapp,
-  
-  FaArrowUp,
-} from "react-icons/fa";
+import { FaFacebookF, FaTiktok, FaWhatsapp, FaArrowUp } from "react-icons/fa";
 
 const Footer = () => {
   const [showScroll, setShowScroll] = useState(false);
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState("");
-  const [error, setError] = useState(""); 
+  const [error, setError] = useState("");
 
   const logoColor = "#b30302";
   const textColor = "#b30302";
@@ -30,8 +24,6 @@ const Footer = () => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
-
- 
 
   return (
     <>
@@ -54,17 +46,11 @@ const Footer = () => {
                   }}
                 />
               </div>
-              
-
-  
-
-              
             </div>
 
             {/* Links Grid Section */}
             <div className="col-lg-5 ">
               <div className="row">
-               
                 <div className="col-6 col-sm-4">
                   <h6
                     className="fw-bold mb-4 small text-uppercase"
@@ -88,10 +74,10 @@ const Footer = () => {
                       >
                         Work Experience
                       </a>
-                    </li> 
+                    </li>
                   </ul>
                 </div>
-               <div className="col-12 col-sm-4 mt-4 mt-sm-0">
+                <div className="col-12 col-sm-4 mt-4 mt-sm-0">
                   <h6
                     className="fw-bold mb-4 small text-uppercase"
                     style={{ color: textColor }}
@@ -110,8 +96,10 @@ const Footer = () => {
                     {/* Email Section */}
                     <li className="mb-3">
                       <a
-                        href="mailto:prem.khatiwada2052@gmail.com"
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=prem.khatiwada2052@gmail.com"
                         className="text-reset text-decoration-none footer-link d-block"
+                        target="_blank"
+                        rel="noopener noreferrer"
                       >
                         prem.khatiwada2052@gmail.com
                       </a>
@@ -137,20 +125,20 @@ const Footer = () => {
           <div className="row align-items-center text-center text-md-start gy-4">
             <div className="col-md-6">
               <p className="text-white small mb-0">
-  &copy; {new Date().getFullYear()}{" "}
-  <span className="text-white">
-    Developed by{" "}
-    <a
-      href="https://sushimchaudhary.com.np/"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-[#b30302]! text-decoration-none fw-semibold"
-    >
-      sushim ch
-    </a>
-  </span>
-    {" "}all rights reserved.
-</p>
+                &copy; {new Date().getFullYear()}{" "}
+                <span className="text-white">
+                  Developed by{" "}
+                  <a
+                    href="https://sushimchaudhary.com.np/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#b30302]! text-decoration-none fw-semibold"
+                  >
+                    sushim ch
+                  </a>
+                </span>{" "}
+                all rights reserved.
+              </p>
             </div>
             <div className="col-md-6 text-md-end">
               <div className="d-flex justify-content-center justify-content-md-end gap-4">

@@ -27,7 +27,7 @@ const Contact = () => {
         "service_z2p7ey7",
         "template_ryx3msc",
         formRef.current,
-        "ryHvP3IeUyGWib4si"
+        "ryHvP3IeUyGWib4si",
       )
       .then(() => {
         setMessageStatus("Message sent successfully!");
@@ -93,7 +93,7 @@ const Contact = () => {
                 {
                   icon: <BiEnvelope size={24} />,
                   label: "Email",
-                  link: "mailto:prem.khatiwada2052@gmail.com",
+                  link: "https://mail.google.com/mail/?view=cm&fs=1&to=prem.khatiwada2052@gmail.com",
                   value: "prem.khatiwada2052@gmail.com",
                   color: "#b30302",
                   hoverBg: "#b30302",
@@ -138,7 +138,7 @@ const Contact = () => {
               ].map(
                 (
                   { icon, label, link, value, color, hoverBg, hrefBlank },
-                  idx
+                  idx,
                 ) => (
                   <div
                     key={idx}
@@ -185,11 +185,8 @@ const Contact = () => {
                       </a>
                     </div>
                   </div>
-                )
+                ),
               )}
-
-            
-            
             </div>
           </div>
 
@@ -253,7 +250,7 @@ const Contact = () => {
                       title,
                       onChange,
                     },
-                    idx
+                    idx,
                   ) => (
                     <div className="form-floating mb-4" key={idx}>
                       <input
@@ -270,12 +267,10 @@ const Contact = () => {
                       />
                       <label htmlFor={id}>
                         {label}
-                        {required && (
-                          <span className="text-[#b30302]">*</span>
-                        )}
+                        {required && <span className="text-[#b30302]">*</span>}
                       </label>
                     </div>
-                  )
+                  ),
                 )}
 
                 <div className="form-floating mb-4">
@@ -293,10 +288,7 @@ const Contact = () => {
                 </div>
 
                 <div className="mb-1 text-center">
-                  <button
-                    type="submit"
-                    className="btn submit-btn px-5 py-2"
-                  >
+                  <button type="submit" className="btn submit-btn px-5 py-2">
                     Send Me
                   </button>
                 </div>
@@ -338,7 +330,9 @@ const Contact = () => {
                     font-size: 1.05rem;
                     border-radius: 6px;
                     border: none;
-                    transition: transform 0.3s ease, box-shadow 0.3s ease,
+                    transition:
+                      transform 0.3s ease,
+                      box-shadow 0.3s ease,
                       background-color 0.3s ease;
                     box-shadow: 0 6px 20px rgba(179, 3, 2, 0.3);
                     animation: pulse 2.2s infinite ease-in-out;
