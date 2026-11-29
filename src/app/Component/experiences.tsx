@@ -37,12 +37,13 @@ const experienceData: ExperienceItem[] = [
   //     "Coordinating dispatch efficiency and resource allocation",
   //   ],
   // },
+  
   {
     role: "Branch Manager",
     organization: "Nepal Can Move Pvt. Ltd.",
     location: "Kapan, Kathmandu",
-    duration: "11 months",
-    period: "September, 2024 - August, 2025",
+    duration: "1 year",
+    period: "September 11, 2024 - September 16, 2025",
     icon: Building2,
     accent: "#8f0201",
     highlights: [
@@ -55,7 +56,7 @@ const experienceData: ExperienceItem[] = [
     organization: "Hyanglafyafulla Construction Pvt. Ltd.",
     location: "Lalitpur",
     duration: "3 years, 1 month",
-    period: "August, 2021 - September, 2024",
+    period: "August 10, 2021 - September 5, 2024",
     icon: Briefcase,
     accent: "#b30302",
     highlights: [
@@ -68,7 +69,7 @@ const experienceData: ExperienceItem[] = [
     organization: "National Reconstruction Authority",
     location: "Okhaldhunga",
     duration: "1 year, 10 months",
-    period: "September, 2019 - July, 2021",
+    period: "September 4, 2019 - July 15, 2021",
     icon: Building2,
     accent: "#8f0201",
     highlights: [
@@ -81,7 +82,7 @@ const experienceData: ExperienceItem[] = [
     organization: "Subisu Engineering Consultancy",
     location: "Itahari",
     duration: "11 months",
-    period: "September, 2018 - August, 2019",
+    period: "September 9, 2018 - August 31, 2019",
     icon: Briefcase,
     accent: "#b30302",
     highlights: [
@@ -90,24 +91,11 @@ const experienceData: ExperienceItem[] = [
     ],
   },
   {
-    role: "Assistant Junior Engineer",
-    organization: "Subisu Engineering Consultancy",
-    location: "Itahari",
-    duration: "11 months",
-    period: "March, 2017 - August, 2018",
-    icon: Building2,
-    accent: "#8f0201",
-    highlights: [
-      "Assisted junior engineering tasks, site checks, and documentation",
-      "Built strong foundational coordination across project workflows",
-    ],
-  },
-  {
     role: "Assistant Sub Engineer",
     organization: "Nepal Red Cross Society",
     location: "Sindhupalchok",
     duration: "1 year, 5 months",
-    period: "July, 2016 - February, 2017",
+    period: "March 13, 2017 - August 31, 2018",
     icon: Briefcase,
     accent: "#b30302",
     highlights: [
@@ -120,7 +108,7 @@ const experienceData: ExperienceItem[] = [
     organization: "Everest Engineering Consultancy",
     location: "Biratnagar",
     duration: "7 months",
-    period: "July, 2015 - February, 2016",
+    period: "July 5, 2016 - February 15, 2017",
     icon: Building2,
     accent: "#8f0201",
     highlights: [
@@ -132,8 +120,8 @@ const experienceData: ExperienceItem[] = [
     role: "Assistant Sub Engineer",
     organization: "Reinforce Engineering Service",
     location: "Kathmandu",
-    duration: "7 months",
-    period: "Engineering Experience",
+    duration: "12 months",
+    period: "July 1, 2015 - June 30, 2016",
     icon: Briefcase,
     accent: "#b30302",
     highlights: [
